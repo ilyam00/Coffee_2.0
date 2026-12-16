@@ -1,0 +1,215 @@
+/* Базовый сброс и общие настройки */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #3b2f2f;
+  background-color: #ffffff;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Контейнер для выравнивания ширины контента */
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Первый экран (.hero) */
+.hero {
+  padding: 56px 0;
+  background-color: #ffffff;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 44px;
+}
+
+.hero-text {
+  flex: 1.1;
+}
+
+.hero h1 {
+  font-size: 38px;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  font-size: 17px;
+  color: #524444;
+}
+
+/* Широкая зелёная окантовка вокруг фото как на макете */
+.hero-media {
+  flex: 0.9;
+  padding: 22px;
+  background-color: #8fc9a0;
+  border-radius: 12px;
+}
+
+.hero-media img {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Жёлтая полоса посередине */
+.strip {
+  background-color: #f7e27c;
+  padding: 22px 0;
+  border-top: 2px solid #e6cf65;
+  border-bottom: 2px solid #e6cf65;
+}
+
+.strip-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+}
+
+.strip-link {
+  font-size: 18px;
+  font-weight: bold;
+  color: #3b2f2f;
+  text-decoration: none;
+  padding: 6px 14px;
+  border-bottom: 3px solid #3b2f2f;
+  transition: opacity 0.2s ease;
+}
+
+.strip-link:hover {
+  opacity: 0.7;
+}
+
+/* Основная секция с карточками: сетка 2x2 по макету */
+.features {
+  padding: 60px 0;
+  background-color: #ffffff;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 36px 40px;
+}
+
+/* Заголовок строго НАД фиолетовым прямоугольником */
+.card-item h3 {
+  font-size: 21px;
+  margin-bottom: 12px;
+  color: #2b2121;
+}
+
+/* Фиолетово-розовый прямоугольник */
+.card-box {
+  background-color: #e4c6ec;
+  border: 2px solid #cfa9da;
+  padding: 28px 26px;
+  border-radius: 10px;
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-box p {
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.card-meta {
+  font-size: 14px;
+  font-weight: bold;
+  color: #5a3c63;
+  padding-top: 12px;
+  border-top: 1px solid rgba(90, 60, 99, 0.25);
+}
+
+/* Жёлтый подвал внизу: кружки сверху, текст снизу по центру */
+.site-footer {
+  padding: 36px 0;
+  background-color: #f7e27c;
+  border-top: 2px solid #e6cf65;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.socials {
+  display: flex;
+  gap: 18px;
+}
+
+.socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid #3b2f2f;
+  background-color: #ffffff;
+  color: #3b2f2f;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.socials a:hover {
+  background-color: #8fc9a0;
+  transform: translateY(-2px);
+}
+
+.copyright {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* Адаптив под смартфоны */
+@media (max-width: 768px) {
+  .hero-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .strip-inner {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
